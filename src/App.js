@@ -8,7 +8,13 @@ function App() {
         <Weather defaultCity="London" />
         <footer>
           This project is coded by{" "}
-          <a href="https://simbiats-portfolio.netlify.app/">Simbiat Taofeek</a>{" "}
+          <a
+            href="https://simbiats-portfolio.netlify.app/"
+            target="blank"
+            rel="noreferrer"
+          >
+            Simbiat Taofeek
+          </a>{" "}
           and open-sourced on {""}
           <a
             href="https://github.com/Simbiat23/react-weather-app"
