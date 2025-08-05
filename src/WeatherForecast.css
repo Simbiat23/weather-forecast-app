@@ -6,6 +6,10 @@
   margin-left: 5px;
 }
 
+.WeatherForecast {
+  margin-top: 20px;
+}
+
 .forecast-icon img {
   width: 45px;
 }
