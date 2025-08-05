@@ -12,7 +12,6 @@ export default function WeatherForecast(props) {
   }, [props.coordinates]);
 
   function handleResponse(response) {
-    console.log(response.data.daily[0]);
     setForecast(response.data.daily);
     setLoaded(true);
   }
@@ -42,7 +41,6 @@ export default function WeatherForecast(props) {
     let latitude = props.coordinates.latitude;
     let apiUrl = `https://api.shecodes.io/weather/v1/forecast?lon=${longitude}&lat=${latitude}&key=${apiKey}`;
     axios.get(apiUrl).then(handleResponse);
-    console.log(latitude);
 
     return null;
   }
