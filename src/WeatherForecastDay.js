@@ -1,6 +1,7 @@
 import React from "react";
 
 export default function WeatherForecastDay(props) {
+    
   function day() {
     let date = new Date(props.data.time * 1000);
 

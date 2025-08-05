@@ -7,7 +7,7 @@ function App() {
       <div className="container">
         <Weather defaultCity="London" />
         <footer>
-          This project is coded by{" "}
+          This project was coded by{" "}
           <a
             href="https://simbiats-portfolio.netlify.app/"
             target="blank"
